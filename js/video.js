@@ -7,9 +7,6 @@ window.addEventListener("load", function () {
   video.autoplay = false;
   video.loop = false;
 
-  // Update volume display on load
-  updateVolumeDisplay();
-
   // --- Play Button ---
   document.querySelector("#play").addEventListener("click", function () {
     video.play();
